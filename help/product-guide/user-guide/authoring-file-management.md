@@ -22,9 +22,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 43e3af5a6d753e6124acf1d56e99497f6b9c4cd9
+source-git-commit: 042d1c46026ea8994a2b639f64b1dc2bde344cd4
 workflow-type: tm+mt
-source-wordcount: '3598'
+source-wordcount: '3550'
 ht-degree: 0%
 ---
 # Gerenciar arquivos e pastas {#id2116G0L08XA}
@@ -82,17 +82,16 @@ Quando a operação for concluída, uma notificação de sucesso ou falha será 
 
   Se você escolher a opção **Manter ambos os arquivos\(s\)**, uma nova cópia do arquivo será criada com um sufixo \(como nomedoarquivo0.extensão\). Uma nova UUID também é atribuída ao arquivo recém-copiado.
 
-  Com a opção Sobrescrever arquivo existente\(s\), se você escolher a opção para criar uma versão a partir da cópia de trabalho existente, então uma nova versão a partir da cópia de trabalho do documento também será criada.
-
   >[!NOTE]
   >
-  > O recurso **Criar nova versão para arquivo carregado** deve ser habilitado pelo administrador. Se esse recurso estiver ativado, uma nova versão do arquivo carregado será criada. Se a opção estiver desmarcada, uma versão do arquivo carregado não será criada. Para obter mais detalhes, consulte a seção *Criar Nova Versão para Arquivo Carregado* em Instalar e configurar o Adobe Experience Manager Guides as a Cloud Service.
+  >A <i>Observação: uma nova versão será criada para o arquivo carregado.</i> A mensagem é exibida quando o administrador habilita o recurso **Criar nova versão para arquivo carregado (create.ver.new.content)**. Quando esse recurso é ativado, uma nova versão é criada para o arquivo carregado. Para obter mais informações, consulte a seção [Criar nova versão para arquivo carregado](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) no artigo Gerenciamento de versão.
+
 
   Se outro usuário já tiver feito check-out de um arquivo para edição e você tentar fazer upload e substituir o arquivo existente, ocorrerá uma falha e um erro será exibido.
 
   >[!NOTE]
   >
-  >O recurso **Substituir Arquivo com Check-out na Atualização** deve ser desabilitado pelo administrador. Se esse recurso estiver ativado, é possível substituir arquivos com check-out. Se o recurso não estiver ativado, um arquivo com check-out não poderá ser substituído. Para obter mais detalhes, consulte *Substituir arquivo com check-out na seção Carregar* na seção Instalar e configurar o Adobe Experience Manager Guides as a Cloud Service.
+  >O recurso **Substituir Arquivo com Check-out na Carregamento** deve ser desabilitado pelo administrador. Se esse recurso estiver ativado, é possível substituir arquivos com check-out. Se o recurso não estiver ativado, um arquivo com check-out não poderá ser substituído. Para obter mais detalhes, consulte [Substituir arquivo com check-out na seção Carregar](../install-conf-guide/version-management.md#overwrite-checked-out-file-on-upload) no artigo Gerenciamento de versão.
 
 
 - *Arrastar e soltar arquivos em um local diferente*: uma nova cópia do arquivo é criada e uma nova UUID também é atribuída a ela no novo local. Aqui, o nome do arquivo é igual ao nome original.
@@ -106,7 +105,7 @@ Quando a operação for concluída, uma notificação de sucesso ou falha será 
 
 Quando o arquivo é substituído, não há alteração no nome do arquivo ou em sua UUID.
 
-O recurso **Criar nova versão para arquivo carregado** deve ser habilitado pelo administrador. Se esse recurso estiver ativado, uma nova versão do arquivo carregado será criada. Se a opção estiver desmarcada, uma versão do arquivo carregado não será criada. Para obter mais detalhes, consulte a seção *Criar nova versão para arquivo carregado* em Instalar e configurar o Adobe Experience Manager Guides as a Cloud Service.
+>A <i>Observação: uma nova versão será criada para o arquivo carregado.</i> A mensagem é exibida quando o administrador habilita o recurso **Criar nova versão para arquivo carregado (create.ver.new.content)**. Quando esse recurso é ativado, uma nova versão é criada para o arquivo carregado. Para obter mais informações, consulte a seção [Criar nova versão para arquivo carregado](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) no artigo Gerenciamento de versão.
 
 
 *Arrastar e soltar arquivo em local diferente*: você tem as opções de **Substituir Arquivo Existente\(s\)**, **Mover Arquivo\(s\) para Novo Local**.
@@ -117,7 +116,7 @@ Se você escolher a opção **Substituir arquivo existente\(s\)**, o arquivo que
 
 Se você escolher a opção **Mover Arquivo\(s\) para Novo Local**, o arquivo existente será movido para o local atual e será substituído pelo arquivo que está sendo carregado. Mover um arquivo para o novo local não interrompe nenhuma referência existente do ou para o arquivo.
 
-Ao substituir ou mover os arquivos, se você escolher a opção para criar uma versão a partir da cópia existente, uma nova versão a partir da cópia de trabalho do documento será criada; o novo arquivo será substituído no local existente ou movido para o novo local.
+>A <i>Observação: uma nova versão será criada para o arquivo carregado.</i> A mensagem é exibida quando o administrador habilita o recurso **Criar nova versão para arquivo carregado (create.ver.new.content)**. Quando esse recurso é ativado, uma nova versão é criada para o arquivo carregado. Para obter mais informações, consulte a seção [Criar nova versão para arquivo carregado](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) no artigo Gerenciamento de versão.
 
 ## Mover arquivos em massa {#move-files-bulk}
 
@@ -146,9 +145,9 @@ Você deve considerar os seguintes pontos antes de executar o processo em lote:
 
 Para mover arquivos em massa, execute as seguintes etapas:
 
-1. Selecione o logotipo do Adobe Experience Manager na parte superior e escolha **Ferramentas**.
-1. Selecione **Guias** na lista de ferramentas.
-1. Selecione o bloco **Ferramenta de movimentação em massa**.
+1. Use o logotipo do Adobe Experience Manager na parte superior e escolha **Ferramentas**.
+1. Select **Guides** da lista de ferramentas.
+1. Select o bloco **Ferramenta de movimentação em massa**.
 1. A página Ferramenta de movimentação em massa é exibida com base em sua configuração. Forneça os seguintes detalhes na página **Ferramenta de movimentação em massa**:
 
    <details>
@@ -168,7 +167,7 @@ Para mover arquivos em massa, execute as seguintes etapas:
 
    - **Caminho do Source\(s\)**: especifique o local das pastas que deseja mover.
 
-     - Selecionar **Pasta de Navegação**  <img src="images/browse-folder-icon.svg" width="25"> para abrir a caixa de diálogo **Selecionar caminho**. Selecione as pastas que deseja mover e escolha **Selecionar** para concluir o processo. Você pode selecionar várias pastas colocadas em locais diferentes no navegador de caminho. O caminho das pastas selecionadas será mantido, permitindo que você as revise ou modifique facilmente ao reabrir a caixa de diálogo.
+     - **Procurar pasta** do Select  <img src="images/browse-folder-icon.svg" width="25"> para abrir a caixa de diálogo **Caminho do Select**. Select as pastas que você deseja mover e escolha **Select** para concluir o processo. Você pode selecionar várias pastas colocadas em locais diferentes no navegador de caminho. O caminho das pastas selecionadas será mantido, permitindo que você as revise ou modifique facilmente ao reabrir a caixa de diálogo.
 
      - Você também pode digitar ou copiar e colar o local de origem. Pressione Enter para adicionar a pasta à lista.
 
@@ -178,13 +177,13 @@ Para mover arquivos em massa, execute as seguintes etapas:
 
    - **Caminho de destino**: especifique o local para onde deseja mover as pastas de origem.
 
-     - Selecionar **Pasta de Navegação** <img src="images/browse-folder-icon.svg" width="25"> para abrir a caixa de diálogo procurar arquivo. Selecione o local para onde deseja mover as pastas de origem. e escolha Selecionar para concluir o processo.
+     - **Procurar pasta** do Select <img src="images/browse-folder-icon.svg" width="25"> para abrir a caixa de diálogo procurar arquivo. Select o local para onde você deseja mover as pastas de origem. e escolha Select para concluir o processo.
      - Também é possível digitar ou copiar e colar o caminho de destino.
 
      A pasta selecionada é exibida junto com seu caminho na caixa de texto.
 
 
-   - Selecione **Movimentação em massa**.
+   - Select **Movimentação em massa**.
 
      O sistema inicia a movimentação dos arquivos do local de origem para o local de destino. Quando o processo for concluído, um resumo do processo de movimentação será mostrado à direita da página.
 
@@ -217,7 +216,7 @@ Para mover arquivos em massa, execute as seguintes etapas:
 
    - **Caminho do Source\(s\)**: especifique o local das pastas que deseja mover.
 
-     - Selecionar **Pasta de Navegação**  <img src="images/browse-folder-icon.svg" width="25"> para abrir a caixa de diálogo **Selecionar caminho**. Selecione as pastas que deseja mover e escolha **Selecionar** para concluir o processo. Você pode selecionar várias pastas colocadas em locais diferentes no navegador de caminho. O caminho das pastas selecionadas será mantido, permitindo que você as revise ou modifique facilmente ao reabrir a caixa de diálogo.
+     - **Procurar pasta** do Select  <img src="images/browse-folder-icon.svg" width="25"> para abrir a caixa de diálogo **Caminho do Select**. Select as pastas que você deseja mover e escolha **Select** para concluir o processo. Você pode selecionar várias pastas colocadas em locais diferentes no navegador de caminho. O caminho das pastas selecionadas será mantido, permitindo que você as revise ou modifique facilmente ao reabrir a caixa de diálogo.
 
      - Você também pode digitar ou copiar e colar o local de origem. Pressione Enter para adicionar a pasta à lista.
 
@@ -227,12 +226,12 @@ Para mover arquivos em massa, execute as seguintes etapas:
 
    - **Caminho de destino**: especifique o local para onde deseja mover as pastas de origem.
 
-     - Selecionar **Pasta de Navegação** <img src="images/browse-folder-icon.svg" width="25"> para abrir a caixa de diálogo procurar arquivo. Selecione o local para onde deseja mover as pastas de origem. e escolha Selecionar para concluir o processo.
+     - **Procurar pasta** do Select <img src="images/browse-folder-icon.svg" width="25"> para abrir a caixa de diálogo procurar arquivo. Select o local para onde você deseja mover as pastas de origem. e escolha Select para concluir o processo.
      - Também é possível digitar ou copiar e colar o caminho de destino.
 
        A pasta selecionada é exibida junto com seu caminho na caixa de texto.
 
-   - Selecione **Movimentação em massa**.
+   - Select **Movimentação em massa**.
 
      O sistema inicia a movimentação dos arquivos do local de origem para o local de destino. Quando o processo for concluído, um resumo do processo de movimentação será mostrado à direita da página.
      ![](images/bulk-move-summary-non-uuid.png){width="650" align="center"}
@@ -264,7 +263,7 @@ Execute as seguintes etapas para pesquisar conteúdo DITA no repositório do Ado
 
    ![](images/dita-element-search.png){width="450" align="center"}
 
-1. *\(Opcional\)* No campo **Selecionar Diretório de Pesquisa**, procure o local em que deseja pesquisar.
+1. *\(Opcional\)* No campo **Diretório de Pesquisa do Select**, procure o local em que deseja pesquisar.
 
 1. No filtro **Elemento DITA**, forneça o **Nome do Elemento**, o **Atributo** e um valor que você deseja pesquisar. Por exemplo, para pesquisar documentos que tenham o elemento `author` que seja o criador `@type`, você precisa fornecer as informações conforme mostrado na seguinte captura de tela:
 
@@ -287,7 +286,7 @@ Execute as seguintes etapas para procurar arquivos com base no status de check-o
 
 1. Abra a interface do Assets.
 
-1. Selecione **Filtro** no painel esquerdo.
+1. **Filtro** do Select no painel esquerdo.
 1. Insira sua palavra-chave de pesquisa na barra de Pesquisa.
 1. Aplique os filtros necessários no painel esquerdo.
 
@@ -368,7 +367,7 @@ Execute as seguintes etapas para exibir e gerenciar o histórico de versões e o
 Execute as seguintes etapas para exibir o histórico de versões de um arquivo não-DITA:
 
 1. Acesse o arquivo na **interface do Assets**.
-1. Selecione o arquivo para o qual deseja exibir o histórico de versões.
+1. Select o arquivo para o qual você deseja exibir o histórico de versões.
 1. No painel à esquerda, selecione **Histórico de Versões** e selecione uma versão.
 1. Você também pode visualizar as miniaturas das diferentes versões em Histórico de versões.
 
@@ -390,4 +389,4 @@ Você também pode gerenciar os rótulos de versão do arquivo no painel Histór
 
 
 
-**Tópico pai:**&#x200B;[&#x200B; Gerenciar conteúdo](authoring.md)
+**Tópico pai:**[ Gerenciar conteúdo](authoring.md)
