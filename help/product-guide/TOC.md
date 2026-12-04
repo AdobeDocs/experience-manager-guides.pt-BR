@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Guides
 user-guide-description: Leia a documentação do produto do Adobe Experience Manager Guides.
 breadcrumb-title: Documentação do AEM Guides
-source-git-commit: f3225fd7090ddfdcba5ec80908d9e300520ae995
+source-git-commit: ab106760f98eb0bb6f7bbabd2bf18506ecbff0a5
 workflow-type: tm+mt
-source-wordcount: '2710'
+source-wordcount: '2716'
 ht-degree: 10%
 ---
 
@@ -19,7 +19,7 @@ ht-degree: 10%
       - {hide-from-toc}[Instruções de implantação](./release-info/deploy-xml-on-aemaacs.md)
       - [Versões na nuvem](./release-info/latest-release-info-cs.md)
       - Versões de 2026 {#2026-releases}
-        - {hide-from-toc}Versão do  2026.11.0 SP1 {#2611-sp1-release}
+        - Versão do {hide-from-toc} 2026.11.0 SP1 {#2611-sp1-release}
           - {hide-from-toc}[Notas de versão](./release-info/release-notes-2026-11-0-sp1.md)
         - Versão 2026.11.0 {#2611-release}
           - [Novidades](./release-info/whats-new-2026-11-0.md)
@@ -234,8 +234,8 @@ ht-degree: 10%
     - [Sobre [!DNL Adobe Experience Manager Guides]](./user-guide/intro.md)
     - [!DNL AEM Guides] trabalhando e os principais recursos {#aemg-works-features}
       - [Como [!DNL AEM Guides] funciona](./user-guide/intro-how-dxml-works.md)
-      - [Recursos da chave [!DNL AEM Guides] &#x200B;](./user-guide/intro-dxml-features.md)
-  - Home page {#home-page}
+      - [Recursos da chave [!DNL AEM Guides] ](./user-guide/intro-dxml-features.md)
+  - Página inicial {#home-page}
     - [Experiência da página inicial [!DNL AEM Guides]](./user-guide/intro-home-page.md)
     - [Interface do repositório](./user-guide/home-page-repository-view.md)
   - Conteúdo do autor {#author-content}
@@ -454,7 +454,7 @@ ht-degree: 10%
     - Gerenciamento de desempenho {#performance-management}
       - [Carregamento paginado de arquivos e pastas](./user-guide/paginated-loading-assets.md)
 - Guia do usuário (interface antiga) {#user-guide-old-ui}
-  - [Visão geral do AEM Guides](https://experienceleague.adobe.com/pt-br/docs/experience-manager-guides/using-old-ui/overview){target="_blank"}
+  - [Visão geral do AEM Guides](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using-old-ui/overview){target="_blank"}
 - Instalação e configuração {#install-conf-guide}
   - [Download, instalação e atualização](./install-conf-guide/introduction.md)
   - Processo de instalação do Cloud Service {#deploy-conf-aemg-cs}
@@ -650,6 +650,7 @@ ht-degree: 10%
     - [Publicação no AEM Guides](./knowledge-base/expert-sessions/publishing-in-aem-guides-aug25.md)
     - [Revisão de conteúdo no AEM Guides](./knowledge-base/expert-sessions/review-in-aem-guides-jan2026.md)
     - [AEM GUIDES - MCP](./knowledge-base/expert-sessions/guides-mcp-oct2026.md)
+    - [AEM Guides - API Rest e Java](./knowledge-base/expert-sessions/guides-apis-nov2026.md)
   - Artigos {#kb-articles}
     - [Visão geral](./knowledge-base/kb-articles/introduction.md)
     - Criação {#authoring}
