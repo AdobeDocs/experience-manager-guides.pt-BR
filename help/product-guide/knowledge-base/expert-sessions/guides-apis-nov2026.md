@@ -3,7 +3,7 @@ title: AEM Guides - APIs
 description: Saiba como conectar o conteúdo do supply chain com as APIs REST do AEM Guides e o Java SDK para automatizar a assimilação, a tradução, a publicação e o pós-processamento de ativos
 feature: Developer Tools, APIs
 role: Developer, Admin, Leader
-source-git-commit: 53b06c0648bb8196d8c58605780006868f7d403f
+source-git-commit: 083e48222bff829960500765eb5a9cd6dfdd1bda
 workflow-type: tm+mt
 source-wordcount: '411'
 ht-degree: 0%
@@ -42,10 +42,10 @@ Nesta sessão, você deverá:
 ## Recursos relacionados
 
 - **[Baixe a coleção do Postman](./assets/aem-guides-api-demo-postman.zip)** usada na demonstração da sessão. Ele abrange a assimilação de conteúdo, tradução, publicação e pós-processamento de ativos e inclui exemplos de conteúdo DITA, um ambiente do Postman e um arquivo README com etapas de configuração.
-- **Documentação da API do AEM Guides** - [no Experience League](https://experienceleague.adobe.com/pt-br/docs/experience-manager-guides/using/api-reference/introduction)
+- **Documentação da API do AEM Guides** - [no Experience League](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction)
 - **Java SDK para AEM Guides (no local)** - `com.adobe.aem:aem-guides-sdk-api` no [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/overview) e a [Referência de Javadoc](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html)
 - **Java SDK para AEM Guides as a Cloud Service** - `com.adobe.aem:aem-dox-sdk-api` no [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-dox-sdk-api/overview) e a [Referência de Javadoc](https://javadoc.io/doc/com.adobe.aem/aem-dox-sdk-api/latest/index.html)
-- **Fórum da comunidade** - Para interações da comunidade específicas de sessão no Experience League, visite [Fórum do AEM Guides](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions?profile.language=pt).
+- **Fórum da comunidade** - Para interações da comunidade específicas de sessão no Experience League, visite [Fórum do AEM Guides](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions).
 
 ## Entre em contato
 
