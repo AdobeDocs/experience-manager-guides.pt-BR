@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Guides
 user-guide-description: Leia a documentação do produto do Adobe Experience Manager Guides.
 breadcrumb-title: Documentação do AEM Guides
-source-git-commit: f3225fd7090ddfdcba5ec80908d9e300520ae995
+source-git-commit: ab106760f98eb0bb6f7bbabd2bf18506ecbff0a5
 workflow-type: tm+mt
-source-wordcount: '2710'
+source-wordcount: '2716'
 ht-degree: 10%
 ---
 
@@ -235,7 +235,7 @@ ht-degree: 10%
     - [!DNL AEM Guides] trabalhando e os principais recursos {#aemg-works-features}
       - [Como [!DNL AEM Guides] funciona](./user-guide/intro-how-dxml-works.md)
       - [Recursos da chave [!DNL AEM Guides] &#x200B;](./user-guide/intro-dxml-features.md)
-  - Home page {#home-page}
+  - Página inicial {#home-page}
     - [Experiência da página inicial [!DNL AEM Guides]](./user-guide/intro-home-page.md)
     - [Interface do repositório](./user-guide/home-page-repository-view.md)
   - Conteúdo do autor {#author-content}
@@ -650,6 +650,7 @@ ht-degree: 10%
     - [Publicação no AEM Guides](./knowledge-base/expert-sessions/publishing-in-aem-guides-aug25.md)
     - [Revisão de conteúdo no AEM Guides](./knowledge-base/expert-sessions/review-in-aem-guides-jan2026.md)
     - [AEM GUIDES - MCP](./knowledge-base/expert-sessions/guides-mcp-oct2026.md)
+    - [AEM Guides - API Rest e Java](./knowledge-base/expert-sessions/guides-apis-nov2026.md)
   - Artigos {#kb-articles}
     - [Visão geral](./knowledge-base/kb-articles/introduction.md)
     - Criação {#authoring}
