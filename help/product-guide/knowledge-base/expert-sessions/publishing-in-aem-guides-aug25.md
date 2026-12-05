@@ -72,7 +72,7 @@ Nesta sessão, abordamos:
 
 - [Instalar novos modelos do AEM Sites](https://experienceleague.adobe.com/pt-br/docs/experience-manager-guides/using/knowledge-base/kb-articles/publishing/aem-site-templates/download-install-aem-sites-templates-cs-kb)
 
-- [Publicação de um único tópico](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/user-guide/map-management-publishing/output-gen/generate-output/single-topic-publishing/publish-content-fragment.html)
+- [Publicação de um único tópico](https://experienceleague.adobe.com/pt-br/docs/experience-manager-guides/using/user-guide/map-management-publishing/output-gen/generate-output/single-topic-publishing/publish-content-fragment.html)
 
 
 
