@@ -64,7 +64,7 @@ O painel esquerdo fornece acesso aos seguintes recursos:
 - [Conteúdo reutilizável](#reusable-content)
 - [Estrutura](#outline)
 
-Alguns dos recursos no painel esquerdo estão disponíveis na seção **Mais**. Selecione o ícone Mais ![](images/Smock_MoreSmallList_18_N.svg) para acessar os recursos abaixo:
+Alguns dos recursos no painel esquerdo estão disponíveis na seção **Mais**. Ícone Select the More ![](images/Smock_MoreSmallList_18_N.svg) para acessar os recursos abaixo:
 
 - [Glossário](#glossary)
 - [Condições](#conditions)
@@ -101,13 +101,13 @@ Por padrão, é possível visualizar os arquivos por títulos. Ao passar o mouse
 
 >[!NOTE]
 >
-> Como administrador, você também pode optar por visualizar a lista de arquivos por nomes de arquivo no Editor. Selecione a opção **Nome do arquivo** na seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
+> Como administrador, você também pode optar por visualizar a lista de arquivos por nomes de arquivo no Editor. A opção **Nome do arquivo** em **Arquivos do editor exibe a seção de configuração** em **Preferências do usuário**.
 
 <details>
     <summary> Criar uma nova coleção </summary>
 
 
-Para criar uma nova coleção, selecione o ícone + ao lado do painel Coleções para exibir a caixa de diálogo **Nova coleção**:
+Para criar uma nova coleção, use o ícone + ao lado do painel Coleções para exibir a caixa de diálogo **Nova coleção**:
 
 ![](images/favorite-new-collection.PNG){width="300"}
 
@@ -167,7 +167,7 @@ Ao selecionar o ícone Repositório, você obtém uma lista de arquivos e pastas
 
 >[!NOTE]
 >
-> Como administrador, você também pode optar por visualizar a lista de arquivos por nomes de arquivo no Editor. Selecione a opção **Nome do arquivo** na seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
+> Como administrador, você também pode optar por visualizar a lista de arquivos por nomes de arquivo no Editor. Select a opção **Nome do arquivo** na seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
 
 São carregados 75 arquivos de cada vez. Cada vez que você seleciona **Carregar mais**... 75 arquivos são carregados e o botão para de ser exibido quando todos os arquivos forem listados. Esse carregamento em lote é eficiente, e você pode acessar os arquivos mais rapidamente em comparação ao carregamento de todos os arquivos existentes em uma pasta.
 
@@ -177,7 +177,7 @@ Você também pode selecionar e reproduzir um arquivo de áudio ou vídeo no Edi
 a visualização do vídeo. No menu de atalho, você também tem as opções para baixar, alterar a reprodução
 velocidade ou visualizar imagem na imagem.
 
-Selecione um mapa e pressione Enter ou clique duas vezes para abri-lo na **Exibição do mapa**. Para obter mais detalhes, consulte a descrição do recurso **Exibição de mapa** no painel esquerdo. Selecione um tópico e pressione Enter ou clique duas vezes para abri-lo na [área de edição de conteúdo](./web-editor-content-editing-area.md). Ser capaz de navegar e abrir um arquivo diretamente do Editor economiza tempo e aumenta a produtividade.
+Select um mapa e pressione Enter ou clique duas vezes para abri-lo na **exibição de Mapa**. Para obter mais detalhes, consulte a descrição do recurso **Exibição de mapa** no painel esquerdo. Select um tópico e pressione Enter ou clique duas vezes para abri-lo na [área de edição de conteúdo](./web-editor-content-editing-area.md). Ser capaz de navegar e abrir um arquivo diretamente do Editor economiza tempo e aumenta a produtividade.
 
 
 
@@ -190,7 +190,7 @@ O Editor fornece filtros aprimorados para pesquisar texto. Você pode pesquisar 
 
 *Aplicar filtros para procurar os arquivos contendo o texto`personal spaceship.`*
 
-Selecione o ícone **Filtrar pesquisa** \(![Ícone Filtrar pesquisa](images/filter-search-icon.svg)\) para abrir o pop-up Filtro.
+Select o ícone **Filtrar Pesquisa** \(![Filtrar filtro](images/filter-search-icon.svg)\) para abrir o pop-up Filtro.
 
 >[!NOTE]
 >
@@ -212,7 +212,7 @@ Você tem as seguintes opções para filtrar os arquivos e restringir sua pesqui
 
 **Filtragem avançada**
 
-Selecione o ícone **Filtragem avançada** ![filtro avançado](images/advanced-filter-gear-icon.svg)para exibir a caixa de diálogo **Filtro avançado**.
+Select o ícone **Filtragem avançada** ![filtro avançado](images/advanced-filter-gear-icon.svg)para exibir a caixa de diálogo **filtro avançado**.
 
 Você pode exibir as seguintes opções nas guias **Geral** e **Avançado**.
 
@@ -225,11 +225,11 @@ Você pode exibir as seguintes opções nas guias **Geral** e **Avançado**.
 
 Está sincronizado com a caixa de pesquisa na janela do repositório. Por exemplo, se você digitar `general purpose` na caixa de pesquisa no painel do repositório, ele também aparecerá na caixa de diálogo **Filtro avançado** e vice-versa.
 
-- **Pesquisar em**: selecione o caminho em que deseja pesquisar os arquivos presentes no repositório do Adobe Experience Manager.
+- **Pesquisar em**: Select o caminho no qual você deseja pesquisar os arquivos presentes no repositório do Adobe Experience Manager.
 - **Arquivos DITA**: você pode procurar todos os **tópicos DITA** e **mapas DITA** presentes no caminho selecionado. Elas são selecionadas por padrão.
 - **Arquivos não DITA**: você pode pesquisar por **Arquivos Ditaval**, **Arquivos de Imagem**, **Multimídia**, **Documentos** e **JSON** no caminho selecionado.
 - **Bloqueado por**: exibe uma lista de usuários. A lista é paginada e carregada de forma assíncrona, mostrando um conjunto limitado de usuários de cada vez e buscando mais à medida que você rola a tela ou navega. Isso melhora a velocidade de carregamento e o desempenho geral, especialmente ao trabalhar com um grande número de usuários.
-- **Modificado após** / **Modificado antes**: filtre o conteúdo com base na data de modificação. Selecione um intervalo de datas no calendário ou escolha uma das seguintes opções de intervalo de tempo:
+- **Modificado após** / **Modificado antes**: filtre o conteúdo com base na data de modificação. Select um intervalo de datas no calendário ou escolha uma das seguintes opções de intervalo de tempo:
   - Nas últimas duas horas
   - Na semana passada
   - No mês passado
@@ -239,13 +239,13 @@ Está sincronizado com a caixa de pesquisa na janela do repositório. Por exempl
 **Avançado**
 
 - **Elementos DITA**: você também pode procurar valores específicos nos atributos dos elementos DITA especificados.
-  - Selecione **Adicionar elemento** para adicionar os elementos, atributos e valores.
+  - Select **Adicionar elemento** para adicionar os elementos, atributos e valores.
   - Aplique os filtros selecionados.
 
-- Selecione **Limpar tudo** para limpar todos os filtros aplicados.
+- Select **Limpar tudo** para limpar todos os filtros aplicados.
 
 
-- Selecione o ícone **Fechar filtro** ![fechar ícone](images/close-icon.svg) para fechar o filtro e retornar ao modo de exibição de árvore do repositório.
+- Ícone **Fechar filtro** ![fechar ícone](images/close-icon.svg) do Select para fechar o filtro e retornar à exibição em árvore do repositório.
 
   >[!NOTE]
   >
@@ -271,7 +271,7 @@ Você pode executar as seguintes ações usando o menu Opções disponível para
 
 Etapas para criar um novo tópico:
 
-1. Selecione **Novo** > **Tópico**.
+1. Select **Novo** > **Tópico**.
 1. A caixa de diálogo **Novo tópico** é exibida.
 
    ![](images/create-topic-dialog.png){width="300"}
@@ -292,7 +292,7 @@ Etapas para criar um novo tópico:
 
 Etapas para criar um novo mapa DITA:
 
-1. Selecione **Novo** > **Mapa DITA**.
+1. Select **Novo** > **mapa DITA**.
 2. A caixa de diálogo **Novo mapa** é exibida.
 
    ![](images/create-map-dialog.png){width="300"}
@@ -310,7 +310,7 @@ Etapas para criar um novo mapa DITA:
 
 Etapas para criar uma nova pasta:
 
-1. Selecione **Nova** > **Pasta**.
+1. Select **Novo** > **Pasta**.
 2. A caixa de diálogo **Nova pasta** é exibida.
 
    ![](images/new-folder-dialog_cs.png){width="300"}
@@ -326,7 +326,7 @@ Etapas para criar uma nova pasta:
 
   ![](images/upload-assets.png){width="300"}
 
-  É possível selecionar uma pasta na qual deseja fazer upload do arquivo, e uma visualização da imagem também é exibida. Se desejar renomear o arquivo, faça isso na caixa de texto nome do arquivo. Selecione **Carregar** para concluir o processo de carregamento de arquivos. Se você tiver arrastado e soltado um arquivo de imagem em um tópico, o arquivo de imagem será adicionado ao artigo e também será carregado.
+  É possível selecionar uma pasta na qual deseja fazer upload do arquivo, e uma visualização da imagem também é exibida. Se desejar renomear o arquivo, faça isso na caixa de texto nome do arquivo. Select **Upload** para concluir o processo de carregamento de arquivos. Se você tiver arrastado e soltado um arquivo de imagem em um tópico, o arquivo de imagem será adicionado ao artigo e também será carregado.
 
   Se o administrador tiver habilitado a opção UUIDs no *XMLEditorConfig*, você exibirá a UUID da imagem carregada na propriedade **Source**.
 
@@ -401,7 +401,7 @@ As várias opções no menu Opções são explicadas abaixo:
 
 - **Editar**: abrir o arquivo para edição. No caso de um arquivo .ditamap/.bookmap, ele é aberto no [Editor de Mapas](map-editor-advanced-map-editor.md#) para edição.
 
-- **Editar no Oxygen**: selecione essa opção para editar o arquivo selecionado no plug-in do conector do Oxygen. O arquivo está aberto para edição.
+- **Editar no Oxygen**: use o Select para editar o arquivo selecionado no plug-in do conector do Oxygen. O arquivo está aberto para edição.
 
   >[!NOTE]
   >
@@ -421,7 +421,7 @@ As várias opções no menu Opções são explicadas abaixo:
 - **Duplicar**: use esta opção para criar uma duplicata ou uma cópia do arquivo selecionado. Você também tem a opção de renomear o arquivo duplicado no prompt Duplicar ativo. Por padrão, o arquivo é criado com um sufixo \(como nomedoarquivo\_1.extensão\). O título do arquivo permanece o mesmo do arquivo de origem, e o novo arquivo começa com a versão 1.0. Todas as referências, tags e metadados são copiados, enquanto as linhas de base não são copiadas no arquivo duplicado.
 
 - **Mover para**: use esta opção para mover o arquivo selecionado para outra pasta.
-  - Você pode digitar o nome da pasta de destino ou escolher **Selecionar caminho** para selecionar a pasta de destino.
+  - Você pode digitar o nome da pasta de destino ou escolher **Caminho do Select** para selecionar a pasta de destino.
   - É possível mover um arquivo de qualquer tipo para qualquer destino na pasta Conteúdo.
   - Dois arquivos não podem ter o mesmo nome. Portanto, não é possível mover um arquivo para uma pasta na qual já exista um arquivo com o mesmo nome.
 
@@ -532,7 +532,7 @@ Por padrão, é possível visualizar os arquivos por títulos. Ao passar o mouse
 
 >[!NOTE]
 >
->Como administrador, você também pode optar por exibir o nome do arquivo do mapa pai que está aberto na exibição de mapa. Selecione a opção **Nome do arquivo** da seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
+>Como administrador, você também pode optar por exibir o nome do arquivo do mapa pai que está aberto na exibição de mapa. Select a opção **Nome do arquivo** da seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
 
 
 Quando você abre um mapa na exibição de mapa, o título do mapa atual é exibido no centro da barra de guias. Se o título for muito longo, uma reticências será exibida e você também poderá passar o mouse sobre o título para ver o título completo na dica de ferramenta.
@@ -555,7 +555,7 @@ Você pode executar as seguintes ações usando o menu Opções do arquivo de ma
 
 - **Editar**: abrir o arquivo de mapa para edição no Editor de Mapa.
 
-- **Selecionar tudo**: selecionar todos os arquivos no mapa.
+- **Select all**: Select todos os arquivos no mapa.
 
 - **Limpar seleção**: Desmarque os arquivos selecionados no mapa.
 
@@ -587,13 +587,13 @@ Você pode executar as seguintes ações usando o menu Opções do arquivo de ma
   >[!NOTE]
   >
   > Esse recurso é ativado por padrão. Se preferir não usar esse recurso em seu ambiente, entre em contato com a equipe de Sucesso do cliente.
-- **Baixar mapa**: selecione esta opção para abrir a caixa de diálogo **Baixar mapa**.
+- **Baixar mapa**: Select esta opção para abrir a caixa de diálogo **Baixar mapa**.
 
   Na caixa de diálogo **Baixar Mapa**, você pode escolher as seguintes opções:
 
-  **Usar Linha de Base**: selecione esta opção para obter uma lista de Linhas de Base criadas para o mapa DITA. Para baixar o arquivo de mapa e seu conteúdo com base em uma Linha de Base específica, selecione a Linha de Base na lista suspensa. Para obter mais detalhes sobre como trabalhar com Linhas de Base, exiba [Trabalhar com Linha de Base](./generate-output-use-baseline-for-publishing.md).
+  **Usar Linha de Base**: Select esta opção para obter uma lista de Linhas de Base criadas para o mapa DITA. Para baixar o arquivo de mapa e seu conteúdo com base em uma Linha de Base específica, selecione a Linha de Base na lista suspensa. Para obter mais detalhes sobre como trabalhar com Linhas de Base, exiba [Trabalhar com Linha de Base](./generate-output-use-baseline-for-publishing.md).
 
-  **Nivelar Hierarquia de Arquivos**: selecione esta opção para salvar todos os tópicos e arquivos de mídia referenciados em uma única pasta.
+  **Nivelar Hierarquia de Arquivos**: Select esta opção para salvar todos os tópicos e arquivos de mídia referenciados em uma única pasta.
 
   Também é possível baixar o arquivo de mapa sem selecionar nenhuma opção. Nesse caso, as últimas versões persistentes dos tópicos e arquivos de mídia referenciados são baixadas.
 
@@ -601,7 +601,7 @@ Você pode executar as seguintes ações usando o menu Opções do arquivo de ma
 
   Você recebe a notificação de que o mapa está pronto para download se estiver pronto para download. Caso o download falhe, você receberá a notificação de que o download do mapa falhou.
 
-  É possível acessar o link de download na Caixa de entrada de notificação do Adobe Experience Manager. Selecione a notificação de mapa gerada na Caixa de entrada para baixar o mapa no formato .zip.
+  É possível acessar o link de download na Caixa de entrada de notificação do Adobe Experience Manager. Select a notificação de mapa gerada na Caixa de entrada para baixar o mapa no formato .zip.
 
   >[!NOTE]
   >
@@ -661,12 +661,12 @@ Por padrão, é possível visualizar os arquivos por títulos. Ao passar o mouse
 
 >[!NOTE]
 >
-> Como administrador, você também pode optar por visualizar a lista de arquivos por nomes de arquivo no Editor. Selecione a opção **Nome do arquivo** da seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
+> Como administrador, você também pode optar por visualizar a lista de arquivos por nomes de arquivo no Editor. Select a opção **Nome do arquivo** da seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
 
 Para adicionar um arquivo DITA ao painel Conteúdo reutilizável, use um dos seguintes métodos:
 
-- Selecione o ícone **+** ao lado de Conteúdo reutilizável para abrir a caixa de diálogo **Selecionar arquivo**.
-- Selecione o arquivo que deseja adicionar e escolha **Selecionar**. Também é possível pesquisar arquivos específicos usando a opção de pesquisa de filtro. Para obter mais detalhes, exiba [Outros recursos no Editor](./web-editor-other-features.md).
+- Select o ícone **+** ao lado de Conteúdo reutilizável para abrir a caixa de diálogo **Arquivo Select**.
+- Select o arquivo que você deseja adicionar e escolha **Select**. Também é possível pesquisar arquivos específicos usando a opção de pesquisa de filtro. Para obter mais detalhes, exiba [Outros recursos no Editor](./web-editor-other-features.md).
 
 
 
@@ -699,7 +699,7 @@ Para inserir conteúdo do painel Conteúdo reutilizável, use um dos seguintes m
 
   >[!NOTE]
   >
-  > Selecione um arquivo e, em seguida, **Visualizar** no menu **Opções** para visualizar o arquivo sem abri-lo. Você também pode visualizar as referências presentes em um tópico. A ID de referência aparece na janela.
+  > Select um arquivo e selecione **Visualizar** no menu **Opções** para visualizar o arquivo sem abri-lo. Você também pode visualizar as referências presentes em um tópico. A ID de referência aparece na janela.
   >
   > A opção **Visualizar** também está disponível no menu **Opções** de um elemento, que fornece uma visualização rápida do elemento antes de inseri-lo.
 
@@ -776,8 +776,8 @@ Para inserir um termo do glossário, basta arrastar e soltar a entrada do painel
 Execute as seguintes etapas para pesquisar termos de texto e substituí-los por abreviações de glossário:
 
 1. Abra o tópico DITA ou o mapa no qual deseja pesquisar e converter o texto ou os termos.
-1. Selecione o painel de glossário para exibir os termos do glossário presentes no mapa-raiz. Você pode arrastar e soltar esses termos para adicioná-los ao tópico aberto.
-1. Selecione a ferramenta **Ponto de acesso** \( ![](images/hotspot-icon.svg)\) no painel Glossário para pesquisar e converter termos de texto específicos em abreviações de glossário vinculadas. Além disso, vice-versa, você pode usá-lo para pesquisar abreviações de glossário e convertê-las em termos de texto.
+1. Select no painel de glossário para exibir os termos do glossário presentes no mapa raiz. Você pode arrastar e soltar esses termos para adicioná-los ao tópico aberto.
+1. Select a ferramenta **Ponto de acesso** \( ![](images/hotspot-icon.svg)\) no painel Glossário para pesquisar e converter termos de texto específicos em abreviações de glossário vinculadas. Além disso, vice-versa, você pode usá-lo para pesquisar abreviações de glossário e convertê-las em termos de texto.
 
 </details>
 
@@ -787,7 +787,7 @@ Você pode definir as seguintes configurações da ferramenta Ponto de acesso:
 ![](images/glossary-hotspot-tool.png){width="300"}
 
 
-- **Chaves do glossário**: selecione as chaves do glossário no mapa DITA que você deseja usar para a pesquisa no tópico selecionado. As teclas selecionadas serão exibidas abaixo. Você pode remover uma chave selecionada selecionando o ícone **Remover**.
+- **Chaves do glossário**: Select as chaves do glossário do mapa DITA que você deseja usar para a pesquisa no tópico selecionado. As teclas selecionadas serão exibidas abaixo. Você pode remover uma chave selecionada selecionando o ícone **Remover**.
 
 - **Tópicos**: escolha o **Tópico atual** aberto no Editor, todos os **Tópicos abertos** no mapa atual ou o **Mapa atual** sendo editado no Editor de Mapa para pesquisar os termos.
 - **Filtrar Tópicos por Status**: você pode optar por limitar a pesquisa a tópicos que tenham o status de documento selecionado. Os tópicos podem estar no status Rascunho, Editar, Em revisão, Aprovado, Revisado, Concluído ou em qualquer um dos estados configurados pela organização.
@@ -798,11 +798,11 @@ Você pode definir as seguintes configurações da ferramenta Ponto de acesso:
   - **Converter apenas a primeira instância**: se várias instâncias do termo pesquisado estiverem presentes em um tópico, somente a primeira instância será convertida.
   - **Bloquear arquivo antes da conversão**: o arquivo pesquisado é bloqueado antes da conversão dos termos.
   - **Criar uma nova versão após a conversão**: uma nova versão do tópico é criada após a conclusão da conversão dos termos.
-- O botão **Avançar** será exibido se você selecionar **Manualmente para cada tópico**. Selecione **Avançar** para converter os termos de cada tópico com base nas configurações selecionadas. Ele solicita a conversão de termos em cada tópico e passa para o próximo arquivo. Você pode optar por converter um termo ou ignorá-lo e passar para o próximo termo.
+- O botão **Avançar** será exibido se você selecionar **Manualmente para cada tópico**. Select **Avançar** para converter os termos de cada tópico com base nas configurações selecionadas. Ele solicita a conversão de termos em cada tópico e passa para o próximo arquivo. Você pode optar por converter um termo ou ignorá-lo e passar para o próximo termo.
 
   ![](images/manual-convert-skip.png){width="300"}
 
-- O botão **Converter** será exibido se você selecionar a opção **Automaticamente para todos os tópicos**. Selecione **Converter** para converter todos os termos encontrados no documento em abreviações de glossário vinculadas.
+- O botão **Converter** será exibido se você selecionar a opção **Automaticamente para todos os tópicos**. Select **Convert** para converter todos os termos encontrados no documento em abreviações de glossário vinculadas.
 
 Uma lista de **Tópicos Atualizados** com os termos convertidos e **Tópicos com Erro** é exibida. Passe o mouse sobre o ícone de informações próximo a Tópicos com erro para ver os detalhes do erro.
 
@@ -1052,9 +1052,9 @@ Você também pode alterar o valor do esquema do assunto usando a lista suspensa
 
 Execute as seguintes etapas para alterar o valor:
 
-1. Selecione um atributo na lista suspensa **Atributo**.
+1. Select um atributo da lista suspensa **Atributo**.
 1. Selecione **Editar**.
-1. Selecione o valor necessário na lista suspensa **Valor**.
+1. Select o valor necessário da lista suspensa **Valor**.
 1. Selecione **Atualizar**.
 
 Você também pode aplicar valores a um atributo selecionando vários valores na lista suspensa.
@@ -1103,11 +1103,11 @@ Os trechos são pequenos fragmentos de conteúdo que podem ser reutilizados em v
 
 Para adicionar um trecho, use um dos seguintes métodos:
 
-1. Selecione o ícone **+** ao lado de Trechos para abrir a caixa de diálogo **Novo Trecho**.
+1. Select o ícone **+** ao lado de Trechos para abrir a caixa de diálogo **Novo Trecho**.
 
    ![](images/snippet-new-dialog.png){width="300"}
 
-   Na caixa de diálogo Novo trecho, forneça um Título que apareça no painel Trechos, uma Descrição, selecione um Formato (DITA ou HTML) para o seu conteúdo e forneça um código do conteúdo do trecho que você deseja criar. Selecione **Criar** para salvar e criar o trecho.
+   Na caixa de diálogo Novo trecho, forneça um Título que apareça no painel Trechos, uma Descrição, selecione um Formato (DITA ou HTML) para o seu conteúdo e forneça um código do conteúdo do trecho que você deseja criar. Select **Create** para salvar e criar o trecho.
 
 2. Na área de edição de conteúdo, clique com o botão direito do mouse na navegação estrutural do elemento que você deseja usar como snippet e escolha **Criar snippet** no menu de contexto. A caixa de diálogo Novo trecho é exibida com o código XML do elemento selecionado preenchido no campo **Conteúdo**. Insira o **Título** e a **Descrição** para o trecho e selecione **Criar** para salvar o trecho.
 
@@ -1121,7 +1121,7 @@ Para adicionar um trecho, use um dos seguintes métodos:
 
 Para inserir um trecho, use um dos seguintes métodos:
 
-- Selecione um trecho no painel Snippets e arraste-o e solte-o no local desejado no seu tópico. Também é possível usar as opções de filtro na parte superior do painel Fragmentos para refinar a visualização:
+- Select um trecho do painel Snippets e arraste-o e solte-o no local desejado no seu tópico. Também é possível usar as opções de filtro na parte superior do painel Fragmentos para refinar a visualização:
 
   - **Mostrar todos os trechos**: lista todos os trechos disponíveis, incluindo os formatos DITA e HTML.
   - **Mostrar apenas os trechos aplicáveis**: Filtra a lista para mostrar apenas os trechos relevantes ao seu tópico ou contexto atual. Por exemplo, se estiver trabalhando em um tópico DITA, os trechos de HTML serão excluídos da lista para garantir a precisão contextual.
@@ -1147,7 +1147,7 @@ Por padrão, é possível visualizar os arquivos por títulos. Ao passar o mouse
 
 >[!NOTE]
 >
-> Como administrador, você também pode optar por visualizar a lista de arquivos no Editor. Selecione a opção **Nome do arquivo** da seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
+> Como administrador, você também pode optar por visualizar a lista de arquivos no Editor. Select a opção **Nome do arquivo** da seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
 
 Para saber como criar modelos personalizados, exiba [Criar mapas com base em modelos personalizados](./create-maps-customized-templates.md).
 
@@ -1181,7 +1181,7 @@ Por padrão, é possível visualizar os arquivos por títulos. Ao passar o mouse
 
 >[!NOTE]
 >
-> Como administrador, você também pode optar por visualizar a lista de nomes de arquivo no Editor. Selecione a opção **Nome do arquivo** da seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
+> Como administrador, você também pode optar por visualizar a lista de nomes de arquivo no Editor. Select a opção **Nome do arquivo** da seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
 
 O recurso Localizar e substituir pode ser usado em dois modos distintos, dependendo de suas necessidades:
 
@@ -1204,7 +1204,7 @@ Para executar a pesquisa global e substituir pelo modo Source, execute as seguin
 
 1. Abra o painel global **Localizar e substituir**.
 1. Habilitar a opção **Usar o modo de origem**.
-1. Selecione a lista suspensa **Caminho** e selecione uma das seguintes opções para realizar a pesquisa.
+1. Clique na lista suspensa **Caminho** e selecione uma das seguintes opções para realizar a pesquisa.
 
    - **Caminho**: para pesquisar no caminho selecionado
    - **Mapa**: para pesquisar em algum mapa específico a partir do Repositório ou de Coleções
@@ -1219,7 +1219,7 @@ Para executar a pesquisa global e substituir pelo modo Source, execute as seguin
 
    - **Tipo de arquivo**: escolha o tipo de arquivo; **Tópicos** e **Mapas** onde deseja pesquisar o texto
    - **Estado do documento**: você pode selecionar um estado de documento nas opções disponíveis. As opções de estado do documento exibidas são derivadas dos perfis de Pasta. Eles representam o conjunto combinado de todos os estados de documento possíveis nesses perfis. Os estados padrão incluem Em revisão, Concluído, Rascunho, Aprovado, Editar e Revisado.
-   - **Última modificação**: filtrar conteúdo com base na data de modificação. Selecione um intervalo de datas no calendário ou escolha uma das seguintes opções de intervalo de tempo:
+   - **Última modificação**: filtrar conteúdo com base na data de modificação. Select um intervalo de datas no calendário ou escolha uma das seguintes opções de intervalo de tempo:
 
      - Nas últimas 2 horas
      - Na semana passada
@@ -1234,22 +1234,22 @@ Para executar a pesquisa global e substituir pelo modo Source, execute as seguin
 
    ![](images/search-icon.png){width="350"}
 
-1. Selecione um arquivo na lista de resultados da pesquisa. O arquivo é aberto na visualização Source com o termo pesquisado destacado no conteúdo.
+1. Select um arquivo da lista de resultados da pesquisa. O arquivo é aberto na visualização Source com o termo pesquisado destacado no conteúdo.
 
 1. Digite o termo que você deseja usar como substituição no campo **Substituir por**. Para personalizar como as substituições são aplicadas, clique no ícone **Configurações** ao lado do campo e escolha entre as opções disponíveis.
 
-   - **Substituir arquivos desbloqueados**: selecione esta opção para permitir a substituição nos arquivos desbloqueados.
+   - **Substituir arquivos desbloqueados**: use esta opção para permitir a substituição nos arquivos desbloqueados.
 
-   - **Criar nova versão após substituir**: selecione essa opção se desejar criar uma nova versão do tópico no qual você escolhe substituir o texto. Você também pode fornecer comentários de versão que serão adicionados com cada arquivo atualizado. Se você não selecionar essa opção, as alterações serão salvas na versão atual do tópico e nenhuma nova versão será criada.
+   - **Criar nova versão após substituir**: use esta opção para criar uma nova versão do tópico no qual você opta por substituir o texto. Você também pode fornecer comentários de versão que serão adicionados com cada arquivo atualizado. Se você não selecionar essa opção, as alterações serão salvas na versão atual do tópico e nenhuma nova versão será criada.
 
    ![](images/replace-settings-source-mode.png){width="350"}
 
 
-1. Selecione **Substituir ocorrência** para substituir a cadeia de caracteres de pesquisa atualmente destacada no tópico ou selecione as setas superior e inferior para mover para a próxima ocorrência ou ocorrência anterior do texto.
+1. Select **Substituir ocorrência** para substituir a cadeia de caracteres de pesquisa atualmente destacada no tópico ou selecione as setas superior e inferior para mover para a próxima ocorrência ou ocorrência anterior do texto.
 
    ![](images/replace-occurrence.png){width="350"}
 
-1. Selecione **Substituir tudo** para substituir todas as ocorrências da cadeia de caracteres pesquisada em todos os arquivos pesquisados pela cadeia de caracteres de substituição especificada de uma única vez. Você receberá uma notificação depois que todas as ocorrências forem substituídas.
+1. Select **Substituir tudo** para substituir todas as ocorrências da cadeia de caracteres pesquisada em todos os arquivos pesquisados pela cadeia de caracteres de substituição especificada de uma única vez. Você receberá uma notificação depois que todas as ocorrências forem substituídas.
 
    ![](images/replace-all.png){width="350"}
 
@@ -1289,7 +1289,7 @@ Somente uma operação de substituição total pode ser executada de cada vez em
 Para executar a pesquisa global e substituir sem o modo Source, execute as seguintes etapas:
 
 1. Abra o painel global **Localizar e substituir**.
-1. Selecione a lista suspensa **Caminho** e escolha uma das seguintes opções para realizar a pesquisa.
+1. Clique na lista suspensa **Caminho** e escolha uma das seguintes opções para realizar a pesquisa.
 
    - **Caminho**: para pesquisar no caminho selecionado
    - **Mapa**: para pesquisar em algum mapa específico a partir do Repositório ou de Coleções
@@ -1300,9 +1300,9 @@ Para executar a pesquisa global e substituir sem o modo Source, execute as segui
 1. Insira a cadeia de caracteres de pesquisa no campo **Localizar**. Para restringir os resultados, selecione o ícone **Filtro** ao lado do campo Localizar e selecione os seguintes filtros desejados:
 
 
-   - **Somente palavras inteiras**: selecione esta opção se desejar pesquisar toda a cadeia de caracteres de pesquisa. Por exemplo, se você inserir sobre na cadeia de caracteres de pesquisa, o resultado da pesquisa retornará todos os arquivos contendo palavras como sobre e visão geral. Se quiser restringir a pesquisa para retornar o termo exato inserido, selecione essa opção.
+   - **Somente palavras inteiras**: use esta opção para Select se desejar pesquisar toda a cadeia de caracteres de pesquisa. Por exemplo, se você inserir sobre na cadeia de caracteres de pesquisa, o resultado da pesquisa retornará todos os arquivos contendo palavras como sobre e visão geral. Se quiser restringir a pesquisa para retornar o termo exato inserido, selecione essa opção.
 
-   - **Incluir referências indiretas**: selecione essa opção se desejar pesquisar a cadeia de caracteres nas referências indiretas também no mapa DITA. Por padrão, isso fica desativado para que a pesquisa seja executada somente nas referências diretas.
+   - **Incluir referências indiretas**: use esta opção se desejar pesquisar a cadeia de caracteres nas referências indiretas também no mapa DITA. Por padrão, isso fica desativado para que a pesquisa seja executada somente nas referências diretas.
 
    ![](images/find-filters.png){width="350"}
 
@@ -1310,22 +1310,22 @@ Para executar a pesquisa global e substituir sem o modo Source, execute as segui
 
    ![](images/search-icon.png){width="350"}
 
-1. Selecione um arquivo na lista de resultados da pesquisa. O arquivo é aberto na visualização Autor na área de edição de conteúdo com o termo pesquisado realçado no conteúdo.
+1. Select um arquivo da lista de resultados da pesquisa. O arquivo é aberto na visualização Autor na área de edição de conteúdo com o termo pesquisado realçado no conteúdo.
 
 1. Digite o termo que você deseja usar como substituição no campo **Substituir por**. Para personalizar como as substituições são aplicadas, clique no ícone **Configurações** ao lado do campo e escolha entre as opções disponíveis.
 
-   - **Bloquear arquivo antes de substituir**: selecione esta opção se desejar bloquear um arquivo automaticamente antes de substituir a cadeia de caracteres de pesquisa. Essa configuração é mais relevante caso o administrador tenha ativado a configuração para bloquear um arquivo antes de editar. Com a configuração de backend ativada, você deve selecionar essa opção. Isso impedirá que a caixa de diálogo de bloqueio de arquivo solicite que você bloqueie todos os arquivos antes de fazer qualquer alteração. Se você não selecionar essa opção, um prompt será exibido antes que um arquivo seja aberto para edição.
+   - **Bloquear arquivo antes de substituir**: Select esta opção se você deseja bloquear um arquivo automaticamente antes de substituir a cadeia de caracteres de pesquisa. Essa configuração é mais relevante caso o administrador tenha ativado a configuração para bloquear um arquivo antes de editar. Com a configuração de backend ativada, você deve selecionar essa opção. Isso impedirá que a caixa de diálogo de bloqueio de arquivo solicite que você bloqueie todos os arquivos antes de fazer qualquer alteração. Se você não selecionar essa opção, um prompt será exibido antes que um arquivo seja aberto para edição.
 
-   - **Criar nova versão após substituir**: selecione essa opção se desejar criar uma nova versão do tópico no qual você escolhe substituir o texto. Você também pode fornecer comentários de versão que serão adicionados com cada arquivo atualizado. Se você não selecionar essa opção, as alterações serão salvas na versão atual do tópico e nenhuma nova versão será criada.
+   - **Criar nova versão após substituir**: use esta opção para criar uma nova versão do tópico no qual você opta por substituir o texto. Você também pode fornecer comentários de versão que serão adicionados com cada arquivo atualizado. Se você não selecionar essa opção, as alterações serão salvas na versão atual do tópico e nenhuma nova versão será criada.
 
    ![](images/replace-settings.png){width="350"}
 
 
-1. Selecione **Substituir ocorrência** para substituir a cadeia de caracteres de pesquisa atualmente destacada no tópico ou selecione as setas superior e inferior para ir até a próxima ocorrência ou a ocorrência anterior do texto
+1. Select **Substituir ocorrência** para substituir a cadeia de caracteres de pesquisa atualmente destacada no tópico ou selecione as setas superior e inferior para mover para a próxima ocorrência ou ocorrência anterior do texto
 
    ![](images/replace-occurrence.png){width="350"}
 
-1. Selecione **Substituir tudo** para substituir todas as ocorrências do termo pesquisado em um único arquivo pelo termo de substituição em um único processo. Você receberá uma notificação depois de substituir todas as ocorrências no arquivo selecionado.
+1. Select **Substituir tudo** para substituir todas as ocorrências do termo pesquisado em um único arquivo pelo termo de substituição de uma única vez. Você receberá uma notificação depois de substituir todas as ocorrências no arquivo selecionado.
 
    >[!NOTE]
    >
@@ -1363,7 +1363,7 @@ O painel de revisão exibe as tarefas de revisão. Por padrão, é possível vis
 
 >[!NOTE]
 >
-> Como administrador, você também pode optar por visualizar a lista de arquivos por nomes de arquivo no Editor. Selecione a opção **Nome do arquivo** da seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
+> Como administrador, você também pode optar por visualizar a lista de arquivos por nomes de arquivo no Editor. Select a opção **Nome do arquivo** da seção **Configuração de exibição dos arquivos do editor** em **Preferências do usuário**.
 
 Como autor, você pode abordar os comentários em um tópico usando o Editor.
 
@@ -1373,10 +1373,10 @@ Como autor, você pode abordar os comentários em um tópico usando o Editor.
 
 Para exibir os comentários de revisão nas tarefas de revisão ativas que estão presentes em seus projetos, execute as seguintes etapas:
 
-1. Selecione Revisar no painel esquerdo. O painel **Revisão** é aberto.  Todos os projetos de revisão e as tarefas de revisão ativas nos projetos de revisão, dos quais você faz parte, são exibidos.
+1. Revisão do Select no painel esquerdo. O painel **Revisão** é aberto.  Todos os projetos de revisão e as tarefas de revisão ativas nos projetos de revisão, dos quais você faz parte, são exibidos.
 
    ![](images/web-editor-review-panel.png){width="300"}
-1. Selecione um projeto de revisão e, em seguida, selecione uma tarefa de revisão na lista para abri-lo.
+1. Select um projeto de revisão e, em seguida, selecione uma tarefa de revisão na lista para abri-la.
 1. Você pode selecionar o ícone **Abrir painel do projeto** para abrir o projeto no **console de Projetos**.
 
    ![](images/web-editor-project-dashboard.png){width="300"}
@@ -1385,7 +1385,7 @@ Para exibir os comentários de revisão nas tarefas de revisão ativas que estã
 
    - Insira o termo ou texto de pesquisa que deseja localizar no título do projeto. Pressione Enter para realizar a pesquisa. Por exemplo, você pode pesquisar todos os projetos com o termo &quot;espaço&quot; no título.
 
-   - Selecione ![](images/filter-search-icon.svg) para abrir a caixa de diálogo **Filtro**. Você pode selecionar todos ou somente projetos específicos. Os projetos selecionados estão listados no painel **Revisão**.
+   - Select ![](images/filter-search-icon.svg) para abrir a caixa de diálogo **Filtro**. Você pode selecionar todos ou somente projetos específicos. Os projetos selecionados estão listados no painel **Revisão**.
 
      ![](images/active-review-select-project.png){width="300"}
 
