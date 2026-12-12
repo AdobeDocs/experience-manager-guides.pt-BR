@@ -19,7 +19,7 @@ Nesta sessão, você aprenderá a usar as APIs do AEM Guides para automatizar a 
 
 ## Gravação da sessão
 
->[!VIDEO](https://video.tv.adobe.com/v/3509172/java-api-guides-api-rest-api)
+>[!VIDEO](https://video.tv.adobe.com/v/3509176?captions=por_br)
 
 ## Realces
 
