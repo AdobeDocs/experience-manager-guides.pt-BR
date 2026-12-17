@@ -9,10 +9,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 7b1cfa6d7136e6a0802eaaab243218ff25b43fdc
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '927'
-ht-degree: 3%
+source-wordcount: '940'
+ht-degree: 4%
 ---
 # Instruções de atualização do 5.2.0 Service Pack 1 (setembro de 2026)
 
@@ -42,7 +42,7 @@ Use os recursos a seguir ao desenvolver plug-ins Java personalizados ou integra�
 |---|---|---|----|
 | 5.2.0 Service Pack 1 (UUID) | 5.2.2 | [API do AEM Guides SDK 5.2.2](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/5.2.2/) | [Javadoc 5.2.2](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html) |
 
-Para obter mais detalhes, consulte [Configurar e usar o JAR da API do repositório central Maven](https://experienceleague.adobe.com/pt-br/docs/experience-manager-guides/using/api-reference/introduction).
+Para obter mais detalhes, consulte [Configurar e usar o JAR da API do repositório central Maven](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction).
 
 
 ### FRAMEMAKER e FRAMEMAKER PUBLISHING SERVER
@@ -55,6 +55,7 @@ Para obter mais detalhes, consulte [Configurar e usar o JAR da API do repositór
 
 | Versão | Janelas do conector Oxygen | Conector Oxygen Mac | Editar no Oxygen Windows | Editar no Oxygen Mac |
 | --- | --- | --- |--- |--- |
+| 5.2.0 Service Pack 1 (UUID) | 3.9-uuid.2 | 3.9-uuid.2 | 2,3 | 2,3 |
 | 5.2.0 Service Pack 1 (UUID) | 3.8-uuid.1 | 3.8-uuid.1 | 2,3 | 2,3 |
 
 ### Versão do modelo da knowledge base
@@ -87,7 +88,7 @@ Você pode atualizar facilmente sua versão atual do Experience Manager Guides p
 >
 > - **Para AEM 6.5 LTS**: o Experience Manager Guides 5.2.0 Service Pack 1 é compatível somente com o AEM 6.5 LTS Service Pack 2.
 > - **Para o AEM 6.5**: o Experience Manager Guides 5.2.0 Service Pack 1 é compatível somente com o AEM 6.5 Service Pack 24, 23 e 22.
-> - Se você estiver usando o AEM 6.5 e planeja migrar para o AEM 6.5 LTS, conclua a atualização do AEM primeiro antes de prosseguir com a atualização do Experience Manager Guides 5.2.0. Para obter detalhes, consulte [Atualização para o Adobe Experience Manager (AEM) 6.5 LTS](https://experienceleague.adobe.com/pt-br/docs/experience-manager-65-lts/content/implementing/deploying/upgrading/upgrade).
+> - Se você estiver usando o AEM 6.5 e planeja migrar para o AEM 6.5 LTS, conclua a atualização do AEM primeiro antes de prosseguir com a atualização do Experience Manager Guides 5.2.0. Para obter detalhes, consulte [Atualização para o Adobe Experience Manager (AEM) 6.5 LTS](https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/implementing/deploying/upgrading/upgrade).
 > - Se você estiver usando o AEM 6.5 e planeja migrar para o AEM 6.5 Service Pack 24 ou posterior, conclua primeiro a atualização do AEM. Depois de concluído, reinstale o Experience Manager Guides 5.2.0. antes de instalar o Experience Manager Guides 5.2.1.
 
 Antes de prosseguir com a atualização para a versão 5.2.0 Service Pack 1 do Experience Manager Guides, você deve considerar os seguintes pontos:
