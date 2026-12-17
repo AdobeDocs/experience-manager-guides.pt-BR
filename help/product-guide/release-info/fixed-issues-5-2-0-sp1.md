@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: 429d2abf0aad8722ac30c08c9c9d134be0759ff4
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '1181'
+source-wordcount: '1257'
 ht-degree: 0%
 ---
 # Correção de problemas na versão 5.2.0 do Service Pack 1 (setembro de 2026)
@@ -70,6 +70,11 @@ Saiba mais sobre as [instruções de atualização para o 5.2.0 Service Pack 1 v
 - Usar `scope="external"` para uma referência ao conteúdo DAM em um tópico ou mapa faz com que o caminho relativo do ativo seja substituído por um GUID. (GUIDES-35605)
 - Para conteúdo criado antes da migração UUID, o download de um mapa com as opções **Manter hierarquia de arquivos** e **Usar nome de arquivo real** selecionadas converte incorretamente os valores `href` de elementos `topicref`, `xref` e `conref` com `scope="external"` em nomes de arquivo baseados em GUID, em vez de reter os caminhos de arquivo relativos originais. Como resultado, as referências externas são quebradas. (GUIDES-46526)
 - Ao fazer upload de ativos por meio da interface do Assets, o status do upload não é exibido. (GUIDES-7207)
+
+## Conector de oxigênio
+
+- Ao abrir um grande mapa DITA no Oxygen XML Author usando o conector UUID AEM Guides, o Oxygen fica sem resposta e a verificação do mapa demora mais do que o esperado. (GUIDES-13646)
+- Ao criar um arquivo aberto pelo conector UUID AEM Guides no Oxygen XML Author, o Seletor de atributos exibirá apenas valores de atributo do perfil da pasta global. Os valores definidos no perfil de nível de pasta aplicado à pasta do arquivo não são exibidos. (GUIDES-62204)
 
 ## Problemas conhecidos
 

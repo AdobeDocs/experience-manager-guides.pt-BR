@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: a3144f0078b2073289043befacc5e2358b9c0e02
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '816'
+source-wordcount: '892'
 ht-degree: 0%
 ---
 # Correção de problemas na versão 5.2.0 do Service Pack 3 (novembro de 2026)
@@ -56,7 +56,7 @@ Saiba mais sobre [as instruções de atualização para o 5.2.0 Service Pack 3 v
 
 ## Linha de base
 
-- A seleção de linha de base salva de uma predefinição é exibida incorretamente como *Nenhuma Linha de Base* após a exclusão da linha de base ou enquanto uma linha de base dinâmica ainda estiver sendo criada. (GUIDES-52690)
+- A seleção de linha de base salva de uma predefinição é exibida incorretamente como *Nenhuma linha de base* após a exclusão da linha de base ou enquanto uma linha de base dinâmica ainda estiver sendo criada. (GUIDES-52690)
 - Em alguns casos, as linhas de base dinâmicas permanecem presas no estado de processamento após uma recriação com falha, fazendo com que a geração de exportação e saída use tópicos desatualizados e versões de mapa sem exibir nenhum erro. (GUIDES-56739)
 
 ## Revisar
@@ -69,6 +69,11 @@ Saiba mais sobre [as instruções de atualização para o 5.2.0 Service Pack 3 v
 - A API de movimentação, a API de renomeação e a interface do usuário do Assets impedem que um ativo DITA seja renomeado com um nome de arquivo baseado em GUID para um nome de arquivo legível. O Assets agora pode ser renomeado para nomes de arquivo legíveis por humanos. No entanto, renomear um nome de arquivo baseado em GUID para outro nome de arquivo baseado em GUID ainda não é permitido. (GUIDES-43006, GUIDES-59684)
 - Quando um ativo não DITA, como uma imagem, que foi migrado de uma configuração não UUID para uma configuração UUID é revertido ou ramificado para outra versão, sua UUID é alterada. As referências existentes ao ativo não são mais resolvidas e a imagem aparece quebrada nos tópicos que fazem referência a ele. (GUIDES-58414)
 - A instalação do Service Pack do Experience Manager Guides remove ferramentas externas instaladas anteriormente, como ACS Commons, da seção **Ferramentas** do AEM. (GUIDES-60365)
+
+## Conector de oxigênio
+
+- Ao abrir um grande mapa DITA no Oxygen XML Author usando o conector UUID AEM Guides, o Oxygen fica sem resposta e a verificação do mapa demora mais do que o esperado. (GUIDES-13646)
+- Ao criar um arquivo aberto pelo conector UUID AEM Guides no Oxygen XML Author, o Seletor de atributos exibirá apenas valores de atributo do perfil da pasta global. Os valores definidos no perfil de nível de pasta aplicado à pasta do arquivo não são exibidos. (GUIDES-62204)
 
 ## Problemas conhecidos
 
