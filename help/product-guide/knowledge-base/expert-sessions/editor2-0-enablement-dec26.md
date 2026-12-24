@@ -40,15 +40,15 @@ Nesta sessão, você aprenderá sobre o seguinte:
 
 ## Recursos relacionados
 
-- **Guias do Usuário** - [Experience League](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/user-guide/author-content/work-with-editor/web-editor).
+- **Guias do Usuário** - [Experience League](https://experienceleague.adobe.com/pt-br/docs/experience-manager-guides/using/user-guide/author-content/work-with-editor/web-editor).
 
-- **Guia do Usuário para configurações** - [Guia do Usuário - configurações](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/user-guide/author-content/work-with-editor/config-editor-settings).
+- **Guia do Usuário para configurações** - [Guia do Usuário - configurações](https://experienceleague.adobe.com/pt-br/docs/experience-manager-guides/using/user-guide/author-content/work-with-editor/config-editor-settings).
 
-- **Guia do Administrador para configurações** - [Guia do Administrador - configurações](https://experienceleague.adobe.com/en/docs/experience-manager-guides-learn/videos/advanced-user-guide/conver-ui-config).
+- **Guia do Administrador para configurações** - [Guia do Administrador - configurações](https://experienceleague.adobe.com/pt-br/docs/experience-manager-guides-learn/videos/advanced-user-guide/conver-ui-config).
 
-- **Guia de desenvolvedores para migração de extensão** - [Migração de extensão](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/knowledge-base/kb-articles/extention-framework/aem-guides-framework/migrating-extensions-new-editor).
+- **Guia de desenvolvedores para migração de extensão** - [Migração de extensão](https://experienceleague.adobe.com/pt-br/docs/experience-manager-guides/using/knowledge-base/kb-articles/extention-framework/aem-guides-framework/migrating-extensions-new-editor).
 
-- **Fórum da comunidade** - Para interações da comunidade específicas de sessão no Experience League, visite [Fórum do AEM Guides](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions).
+- **Fórum da comunidade** - Para interações da comunidade específicas de sessão no Experience League, visite [Fórum do AEM Guides](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions?profile.language=pt).
 
 
 >[!NOTE]
